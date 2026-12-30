@@ -1,0 +1,17 @@
+# 编译产物
+bin/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# 驱动中间产物
+driver/*.obj
+driver/DfReader.sys
+
+# 系统/编辑器
+.vs/
+*.user
+Thumbs.db
+desktop.ini
